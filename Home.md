@@ -12,10 +12,10 @@ Data is pre-processed from its raw form into DwCA format via Python scripts (see
 
 Currently, the ARGA backend consists of a SOLR index running inside a Docker container. The SOLR web interface is not designed to be available for public requests due to the security risk of someone deleting an index, etc. Therefore 2 of the (readonly) SOLR REST endpoints are exposed  via an NGINX rule. E.g.
 
-https://nectar-arga-dev-1.ala.org.au/api/select?q=Koala
+https://nectar-arga-dev-4.ala.org.au/api/select?q=Koala
 
 and
 
-https://nectar-arga-dev-1.ala.org.au/api/get?id=26979f38-e7f8-4d32-898e-365e6289236a
+https://nectar-arga-dev-4.ala.org.au/api/get?id=26979f38-e7f8-4d32-898e-365e6289236a
 
 These are used by the frontend app.
